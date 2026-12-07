@@ -1,7 +1,17 @@
 {
-  "checked_at": "2026-11-23",
+  "checked_at": "2026-12-07",
   "source": "https://www.airbnb.fr/rooms/1616590647208175191",
   "reviews": [
+    {
+      "author": "Dominique",
+      "rating": 5,
+      "source_id": "1505028868926769319",
+      "text": "J’ai passé un agréable séjour ! L’emplacement est idéal, juste à côté de la gare, tout en étant très calme. […]",
+      "excerpt": true,
+      "date": "2026-12",
+      "lang": "fr",
+      "original_date_label": "Il y a 4 jours"
+    },
     {
       "author": "Mohamed-Aymenn",
       "rating": 5,
